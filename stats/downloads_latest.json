@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02T01:01:42Z",
+  "date": "2026-12-03T06:06:18Z",
   "releases": [
     {
       "tag": "dev",
@@ -33,7 +33,7 @@
       "tag": "dev-build-7",
       "name": "🧪 BellePoule Modern Dev v1.0.3 Build #7",
       "published_at": "2026-05-28T14:17:17Z",
-      "total_downloads": 3,
+      "total_downloads": 5,
       "assets": [
         {
           "name": "BellePoule.Modern-dev-1.0.3-build.7-arm64.AppImage",
@@ -41,7 +41,7 @@
         },
         {
           "name": "BellePoule.Modern-dev-1.0.3-build.7-arm64.dmg",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "BellePoule.Modern-dev-1.0.3-build.7-portable.exe",
